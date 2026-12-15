@@ -1,0 +1,16 @@
+x-baseline: &baseline
+  image: alpine:3.23
+  command: ["tail", "-f", "/dev/null"]
+  user: "65534:65534"
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  pids_limit: 64
+  mem_limit: 96m
+  networks: [lab]
+services:
+  c1: *baseline
+  c2: *baseline
+networks:
+  lab:
+    internal: true
