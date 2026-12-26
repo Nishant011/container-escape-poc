@@ -1,0 +1,3 @@
+Saturday 26 December 2026 12:55:03 PM UTC
+Visible mounts on the VM: v1=no, v2=yes
+v2 only. Classic v1 release_agent is not applicable to the observed hierarchy.
